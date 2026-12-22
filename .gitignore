@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python / VS Code local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Large data and trained model artifacts: share separately, not in Git
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+models/*
+!models/README.md
+
+# Temporary logs and local caches
+*.log
+.cache/
